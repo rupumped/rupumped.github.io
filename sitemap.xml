@@ -347,9 +347,17 @@
 </url>
 
 <url>
-	<title>TinyNets Report</title>
-	<loc>https://rupumped.github.io/project-pages/tinynets-report.pdf</loc>
-	<lastmod>2021-09-26</lastmod>
+	<title>TinyNets Journal Paper</title>
+	<loc>https://rupumped.github.io/scholarship/tinynets.pdf</loc>
+	<lastmod>2026-12-13</lastmod>
+	<changefreq>never</changefreq>
+	<priority>0.20</priority>
+</url>
+
+<url>
+	<title>TinyNets BibTeX</title>
+	<loc>https://rupumped.github.io/scholarship/tinynets.bib</loc>
+	<lastmod>2026-12-13</lastmod>
 	<changefreq>never</changefreq>
 	<priority>0.20</priority>
 </url>
